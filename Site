@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M•Rae Visuals | Photography</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Raleway:wght@300;500&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Raleway', sans-serif;
+      background-color: #f8f7f4;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px 40px;
+      background: linear-gradient(to bottom, #f5f2ef, #f8f7f4);
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3em;
+      letter-spacing: 2px;
+      margin: 0;
+    }
+
+    header p {
+      font-style: italic;
+      color: #777;
+      margin-top: 10px;
+    }
+
+    nav {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #444;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #a28d7f;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2em;
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      line-height: 1.8;
+      font-size: 1.1em;
+      max-width: 700px;
+      margin: 0 auto;
+      color: #555;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 15px;
+      margin-top: 40px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 10px;
+      transition: transform 0.4s, box-shadow 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .contact-form {
+      max-width: 600px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    .contact-form input, 
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      font-size: 1em;
+    }
+
+    .contact-form button {
+      background-color: #a28d7f;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      font-size: 1em;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .contact-form button:hover {
+      background-color: #8c776a;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      color: #999;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>M•Rae Visuals</h1>
+    <p>Dreamy, timeless photography with heart</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#gallery">Portfolio</a>
+    <a href="#contact">Contact</a>
+    <a href="#book">Book Me</a>
+  </nav>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      Hi, I’m Madison — the photographer behind <strong>M•Rae Visuals</strong>.  
+      I specialize in capturing raw, honest moments with a soft, vintage aesthetic.  
+      Whether it’s a golden-hour portrait or a cozy in-home session, my goal is to make every photo feel like a memory you can step back into.
+    </p>
+  </section>
+
+  <section id="gallery">
+    <h2>Portfolio</h2>
+    <div class="gallery">
+      <img src="https://source.unsplash.com/600x800/?portrait,film" alt="Portrait sample" />
+      <img src="https://source.unsplash.com/600x800/?couple,photography" alt="Couple sample" />
+      <img src="https://source.unsplash.com/600x800/?wedding,film" alt="Wedding sample" />
+      <img src="https://source.unsplash.com/600x800/?family,photo" alt="Family sample" />
+      <img src="https://source.unsplash.com/600x800/?vintage,portrait" alt="Vintage sample" />
+      <img src="https://source.unsplash.com/600x800/?outdoor,session" alt="Outdoor sample" />
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-form">
+      <form action="https://formspree.io/f/your-form-id" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="_replyto" placeholder="Your Email" required />
+        <textarea name="message" rows="5" placeholder="Tell me about your session idea..." required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="book">
+    <h2>Book a Session</h2>
+    <p>Ready to create something beautiful together?</p>
+    <a href="#contact">
+      <button>Book Now</button>
+    </a>
+  </section>
+
+  <footer>
+    <p>© 2025 M•Rae Visuals | Crafted with love and light ✨</p>
+  </footer>
+</body>
+</html>
